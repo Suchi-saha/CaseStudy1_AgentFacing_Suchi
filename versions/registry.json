@@ -1,0 +1,27 @@
+{
+  "active": "V1",
+  "last_known_good": "V1",
+  "versions": {
+    "V1": {
+      "status": "baseline (last known good)",
+      "bundle": null
+    },
+    "V2": {
+      "status": "candidate",
+      "bundle": null
+    }
+  },
+  "events": [
+    {
+      "timestamp": "2026-12-12T05:56:05+00:00",
+      "kind": "promotion_blocked",
+      "version": "V2",
+      "reasons": [
+        "KPI citation_accuracy = 0.8982035928143712 misses target >= 0.95",
+        "KPI groundedness = 0.8982035928143712 misses target >= 0.9",
+        "KPI hallucination_rate = 0.10179640718562874 misses target <= 0.05",
+        "KPI p95_latency_ms = 11589.079999999998 misses target <= 8000"
+      ]
+    }
+  ]
+}

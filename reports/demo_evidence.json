@@ -1,0 +1,247 @@
+{
+  "generator": "REAL LLM",
+  "1_v2_query": {
+    "active_version": "V2",
+    "executed": "V2-hybrid-rrf",
+    "status": "sufficient",
+    "retrieval": [
+      {
+        "rank": 1,
+        "document": "TKT-22112",
+        "section": "Ticket E-0x7F3A",
+        "method": "hybrid-rrf",
+        "score": 0.0328,
+        "dense_sim": 0.606
+      },
+      {
+        "rank": 2,
+        "document": "MAN-LX200-CFG-2025",
+        "section": "Boot Errors",
+        "method": "hybrid-rrf",
+        "score": 0.0323,
+        "dense_sim": 0.501
+      },
+      {
+        "rank": 3,
+        "document": "KB-1072",
+        "section": "Cause",
+        "method": "hybrid-rrf",
+        "score": 0.0308,
+        "dense_sim": 0.419
+      },
+      {
+        "rank": 4,
+        "document": "KB-1072",
+        "section": "Symptoms",
+        "method": "hybrid-rrf",
+        "score": 0.0306,
+        "dense_sim": 0.469
+      },
+      {
+        "rank": 5,
+        "document": "MAN-LX200-CFG-2025",
+        "section": "Front matter",
+        "method": "hybrid-rrf",
+        "score": 0.0293,
+        "dense_sim": 0.425
+      }
+    ],
+    "sources": [
+      "TKT-22112",
+      "MAN-LX200-CFG-2025",
+      "KB-1072",
+      "KB-1072",
+      "MAN-LX200-CFG-2025"
+    ],
+    "request_id": "54e18716d7f7",
+    "answer_excerpt": "Issue Summary:  \nE-0x7F3A means the BIOS image on the device does not match the signed release. [S2]\n\nPossible Cause:  \nThe error may occur after a BIOS update if the BIOS image does not match the signed release. [S1][S2]\n\nRecommended Troubleshooting Steps:  \nRe-flash the signed BIOS image from the "
+  },
+  "2_rollback": {
+    "timestamp": "2026-12-12T06:24:06+00:00",
+    "previous_version": "V2",
+    "new_version": "V1",
+    "reason": "demo: V2 ranking judged regressive for the hex code query"
+  },
+  "3_v1_same_query": {
+    "active_version": "V1",
+    "executed": "V1-dense",
+    "status": "sufficient",
+    "retrieval": [
+      {
+        "rank": 1,
+        "document": "TKT-22112",
+        "section": "Ticket E-0x7F3A",
+        "method": "dense",
+        "score": 0.606,
+        "dense_sim": 0.606
+      },
+      {
+        "rank": 2,
+        "document": "MAN-LX200-CFG-2025",
+        "section": "Boot Errors",
+        "method": "dense",
+        "score": 0.5006,
+        "dense_sim": 0.501
+      },
+      {
+        "rank": 3,
+        "document": "KB-1072",
+        "section": "Symptoms",
+        "method": "dense",
+        "score": 0.4687,
+        "dense_sim": 0.469
+      },
+      {
+        "rank": 4,
+        "document": "MAN-RX400-TS-2025",
+        "section": "Error Code Summary",
+        "method": "dense",
+        "score": 0.4336,
+        "dense_sim": 0.434
+      },
+      {
+        "rank": 5,
+        "document": "MAN-LX200-CFG-2025",
+        "section": "Front matter",
+        "method": "dense",
+        "score": 0.4255,
+        "dense_sim": 0.425
+      }
+    ],
+    "sources": [
+      "TKT-22112",
+      "MAN-LX200-CFG-2025",
+      "KB-1072",
+      "MAN-RX400-TS-2025",
+      "MAN-LX200-CFG-2025"
+    ],
+    "request_id": "dcd2c4ad832f"
+  },
+  "4_injected_v2_failure": {
+    "active_version": "V2",
+    "executed": "V1-dense",
+    "fallback": {
+      "primary": "V2-hybrid-rrf",
+      "fallback": "V1-dense",
+      "failure_reason": "injected by operator (simulated primary retriever failure)",
+      "timestamp": "2026-12-12T06:24:11.225+00:00",
+      "outcome": "V1 served 5 hits"
+    },
+    "status": "sufficient",
+    "retrieval": [
+      {
+        "rank": 1,
+        "document": "TKT-22112",
+        "section": "Ticket E-0x7F3A",
+        "method": "dense",
+        "score": 0.606,
+        "dense_sim": 0.606
+      },
+      {
+        "rank": 2,
+        "document": "MAN-LX200-CFG-2025",
+        "section": "Boot Errors",
+        "method": "dense",
+        "score": 0.5006,
+        "dense_sim": 0.501
+      },
+      {
+        "rank": 3,
+        "document": "KB-1072",
+        "section": "Symptoms",
+        "method": "dense",
+        "score": 0.4687,
+        "dense_sim": 0.469
+      },
+      {
+        "rank": 4,
+        "document": "MAN-RX400-TS-2025",
+        "section": "Error Code Summary",
+        "method": "dense",
+        "score": 0.4336,
+        "dense_sim": 0.434
+      },
+      {
+        "rank": 5,
+        "document": "MAN-LX200-CFG-2025",
+        "section": "Front matter",
+        "method": "dense",
+        "score": 0.4255,
+        "dense_sim": 0.425
+      }
+    ],
+    "request_id": "f4daf2147cbf"
+  },
+  "5_routing": [
+    {
+      "query": "What does error E102 mean?",
+      "classification": "FACTUAL",
+      "complexity": "simple",
+      "model_key": "model_a",
+      "model_name": "Model A",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "reason": "single factual lookup with no troubleshooting or comparison keywords -> lower-cost model",
+      "identifiers": [
+        "e102"
+      ],
+      "keywords": []
+    },
+    {
+      "query": "Compare errors E102 and E205 and recommend troubleshooting steps.",
+      "classification": "COMPARISON",
+      "complexity": "complex",
+      "model_key": "model_b",
+      "model_name": "Model B",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "reason": "2 distinct error codes ['e102', 'e205'] in one query -> comparison needs multi-document reasoning",
+      "identifiers": [
+        "e102",
+        "e205"
+      ],
+      "keywords": [
+        "compare",
+        "recommend",
+        "steps",
+        "troubleshooting"
+      ]
+    },
+    {
+      "query": "The router power light is amber and the box keeps shutting off. What should I check?",
+      "classification": "TROUBLESHOOTING",
+      "complexity": "complex",
+      "model_key": "model_b",
+      "model_name": "Model B",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "reason": "troubleshooting/decision keywords ['keeps', 'what should'] -> procedure synthesis needs the more capable model",
+      "identifiers": [],
+      "keywords": [
+        "keeps",
+        "what should"
+      ]
+    },
+    {
+      "query": "How do I configure the RX-900 quantum router?",
+      "classification": "TROUBLESHOOTING",
+      "complexity": "complex",
+      "model_key": "model_b",
+      "model_name": "Model B",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "reason": "troubleshooting/decision keywords ['how do i'] -> procedure synthesis needs the more capable model",
+      "identifiers": [
+        "rx-900"
+      ],
+      "keywords": [
+        "how do i"
+      ]
+    }
+  ],
+  "6_insufficient_evidence": {
+    "status": "insufficient",
+    "gate": {
+      "passed": false,
+      "reason": "identifier(s) ['rx-900'] do not appear anywhere in the corpus"
+    },
+    "answer": "I could not find sufficient supporting information in the available knowledge base to provide a reliable resolution. Please escalate this issue for further investigation.",
+    "request_id": "cbc48088aebb"
+  }
+}

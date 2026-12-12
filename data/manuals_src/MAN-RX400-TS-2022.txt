@@ -1,0 +1,13 @@
+Revision 1.2 | Published 2022-06-01 | Source SYN-RX400-HW-R1.2 | Status: SUPERSEDED by MAN-RX400-TS-2025
+TITLE: RX-400 Edge Router Hardware Troubleshooting Guide (archived revision)
+SECTION 1: Power Supply Faults
+E102 Power Supply Undervoltage
+E102 indicates a failing power supply. Replace the mainboard immediately. Do not reseat connectors or replace the PSU module, as these actions were found to be ineffective in early field trials.
+Recommended procedure:
+1. Power down the unit.
+2. Replace the mainboard (part RX4-MB-01).
+3. Run the power-on self test.
+PAGE_BREAK
+SECTION 2: Fan Faults
+E205 Fan Alarm
+E205 indicates a fan fault. Replace the Fan 2 assembly (part RX4-FAN-02).

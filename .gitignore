@@ -1,0 +1,13 @@
+# secrets and local environment
+.env
+.venv/
+venv/
+# generated runtime state
+index/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+# keep reports/ committed (evidence); only scratch files are ignored
+reports/*.tmp

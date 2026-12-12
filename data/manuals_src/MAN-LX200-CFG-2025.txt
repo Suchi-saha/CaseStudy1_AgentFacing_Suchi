@@ -1,0 +1,22 @@
+Revision 2.1 | Published 2025-05-06 | Source SYN-LX200-CFG-R2.1 | Synthetic document
+TITLE: Aster LX-200 Workstation Configuration and Boot Guide
+SECTION 1: Overview
+The Aster LX-200 Workstation (product ID LX-200) ships with BIOS 2.1. This guide covers UEFI settings, Secure Boot, boot errors, and firmware signature errors.
+PAGE_BREAK
+SECTION 2: UEFI and Secure Boot Defaults
+Default UEFI settings on BIOS 2.1:
+Boot mode: UEFI only.
+Secure Boot: Standard (default).
+CSM Support: Disabled.
+Secure Boot requires a UEFI boot entry. Legacy BIOS-only bootloaders are not trusted under Secure Boot.
+PAGE_BREAK
+SECTION 3: Boot Errors
+E410 Boot device not found
+E410 is raised when no UEFI-bootable entry is found on the boot device.
+Recommended procedure:
+1. Enter UEFI setup with the F2 key.
+2. Confirm Boot mode is UEFI.
+3. Confirm the boot entry points to the EFI system partition.
+4. If a legacy-only bootloader is installed, reinstall the bootloader in UEFI mode. Disable Secure Boot only for the repair window.
+E-0x7F3A Firmware signature mismatch
+E-0x7F3A is raised when the BIOS image on the device does not match the signed release. Re-flash the signed BIOS image from the support portal.

@@ -1,0 +1,29 @@
+Revision 3.0 | Published 2025-03-10 | Source SYN-RX400-HW-R3 | Synthetic document
+TITLE: RX-400 Edge Router Hardware Troubleshooting Guide
+SECTION 1: Overview
+The RX-400 Edge Router (product ID RX-400) is a 1U rack appliance. This guide covers hardware fault codes E101 to E103 and E205, the power supply module (part RX4-PSU-02), and the cooling subsystem. Procedures apply to FW 4.2.1 unless noted.
+PAGE_BREAK
+SECTION 2: Power Supply Faults
+E102 Power Supply Undervoltage
+E102 is raised when the 12 V rail from PSU module PSU-R4 drops below 11.4 V for more than 2 seconds. The front-panel PSU LED shows amber.
+Recommended procedure:
+1. Power down the unit and disconnect all power cables.
+2. Open the left side cover and locate connector J7 on the mainboard.
+3. Unseat connector J7, inspect the pins for bent or discolored contacts, and reseat it until the latch clicks.
+4. Reconnect power and start the unit. Check that the PSU LED is green.
+5. If E102 returns after reseating, replace the PSU module PSU-R4 (part RX4-PSU-02) and repeat step 4.
+Mainboard replacement is not a first-line action for E102. Replace the mainboard only after the PSU module and connector J7 have been verified.
+PAGE_BREAK
+SECTION 3: Cooling and Thermal Faults
+E205 Fan 2 Stall or Thermal Alarm
+E205 is raised when Fan 2 speed stays below 800 RPM for 30 seconds, or when the chassis temperature sensor exceeds 70 C.
+Recommended procedure:
+1. Confirm FW 4.2.1 or later is installed. Earlier firmware can raise false E205 alarms below 18 C ambient.
+2. Check that the Fan 2 connector is seated at FAN2 on the mainboard.
+3. Clean the intake filter and confirm the room ambient is below 35 C.
+4. If Fan 2 still reports below 800 RPM after the firmware update, replace the Fan 2 assembly (part RX4-FAN-02).
+SECTION 4: Error Code Summary
+E101 Power Supply Input Fault: check the mains supply.
+E102 Power Supply Undervoltage: see Section 2.
+E103 Power Supply Overtemperature: check the intake airflow.
+E205 Fan 2 Stall or Thermal Alarm: see Section 3.

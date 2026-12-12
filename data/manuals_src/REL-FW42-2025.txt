@@ -1,0 +1,14 @@
+Revision 1.0 | Published 2025-02-18 | Source SYN-RX400-FW-421 | Synthetic document
+TITLE: RX-400 Firmware 4.2.1 Release Notes
+SECTION 1: Release Summary
+Firmware 4.2.1 is the current recommended firmware for the RX-400 Edge Router. It supersedes FW 4.1.3.
+PAGE_BREAK
+SECTION 2: Fixes
+- Fixed false E205 fan alarms below 18 C ambient caused by the fan-curve defect in FW 4.1.x.
+- Fixed intermittent Wi-Fi radio drops that raised E310 under FW 4.1.x.
+- E102 is now logged with the measured PSU rail value.
+SECTION 3: Known Issues
+- E102 may still appear if connector J7 is not fully latched. Reseat connector J7 before replacing hardware (see MAN-RX400-TS-2025).
+- Downgrading from FW 4.2.1 to FW 4.1.3 requires the recovery partition procedure (see KB-1063).
+SECTION 4: Upgrade Notes
+Back up the configuration before upgrading. An upgrade from FW 4.1.x requires a reboot.

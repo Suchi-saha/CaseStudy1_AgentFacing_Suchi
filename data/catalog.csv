@@ -1,0 +1,23 @@
+doc_id,title,doc_type,product,product_version,published_date,revised_date,source_ref,access_tier,status,supersedes,superseded_by,conflict_group,file
+MAN-RX400-TS-2025,RX-400 Edge Router Hardware Troubleshooting Guide,manual,RX-400,Rev 3.0,2025-03-10,2025-03-10,SYN-RX400-HW-R3,public,current,MAN-RX400-TS-2022,,RX400-E102,manuals/MAN-RX400-TS-2025.pdf
+MAN-RX400-TS-2022,RX-400 Edge Router Hardware Troubleshooting Guide,manual,RX-400,Rev 1.2,2022-06-01,2022-06-01,SYN-RX400-HW-R1.2,public,superseded,,MAN-RX400-TS-2025,RX400-E102,manuals/MAN-RX400-TS-2022.pdf
+MAN-LX200-CFG-2025,Aster LX-200 Workstation Configuration and Boot Guide,manual,LX-200,Rev 2.1,2025-05-06,2025-05-06,SYN-LX200-CFG-R2.1,public,current,,,,manuals/MAN-LX200-CFG-2025.pdf
+REL-FW42-2025,RX-400 Firmware 4.2.1 Release Notes,release_note,RX-400,FW 4.2.1,2025-02-18,2025-02-18,SYN-RX400-FW-421,public,current,REL-FW41-2024,,,manuals/REL-FW42-2025.pdf
+REL-FW41-2024,RX-400 Firmware 4.1.3 Release Notes,release_note,RX-400,FW 4.1.3,2024-09-30,2024-09-30,SYN-RX400-FW-413,public,superseded,,REL-FW42-2025,,manuals/REL-FW41-2024.pdf
+REL-PS900-6.1,Orbit Print Server 6.1 Release Notes,release_note,PS-900,6.1,2025-06-12,2025-06-12,SYN-PS900-REL-61,public,current,,,,manuals/REL-PS900-6.1.pdf
+KB-1041,Orbit Print Server 6.x install fails with ERR_DRV_0x80070005,kb,PS-900,6.x,2025-07-01,2025-08-15,SYN-KB-1041,public,current,,,,knowledge_base/KB-1041.md
+KB-1057,RX-400 fan noise and thermal alarms (E205) FAQ,kb,RX-400,FW 4.2.1,2025-03-20,2025-03-20,SYN-KB-1057,public,current,,,,knowledge_base/KB-1057.md
+KB-1063,RX-400 firmware rollback from 4.2.1 to 4.1.3,kb,RX-400,FW 4.2.1,2025-04-08,2025-04-08,SYN-KB-1063,public,current,,,,knowledge_base/KB-1063.md
+KB-1072,LX-200 E410 boot device not found after enabling Secure Boot,kb,LX-200,BIOS 2.1,2025-06-02,2025-06-02,SYN-KB-1072,public,current,,,,knowledge_base/KB-1072.md
+KB-1080,RX-400 Wi-Fi drops on FW 4.1.x (E310),kb,RX-400,FW 4.1.x,2024-11-18,2024-11-18,SYN-KB-1080,public,current,,,,knowledge_base/KB-1080.md
+KB-1090,RX-400 RMA approval thresholds and escalation matrix,kb,RX-400,All,2025-05-01,2025-05-01,SYN-KB-1090,tier2,current,,,,knowledge_base/KB-1090.md
+KB-1091,RX-400 L2 engineering: mainboard RMA procedure,kb,RX-400,All,2025-06-01,2025-06-01,SYN-KB-1091,tier2,current,,,,knowledge_base/KB-1091.md
+TKT-22019,Resolved ticket: E102 PSU undervoltage (connector reseat),ticket,RX-400,FW 4.1.3,2024-11-04,2024-11-06,TKT-22019,public,resolved,,,,tickets/tickets.csv
+TKT-22031,Resolved ticket: E102 recurrence on FW 4.2.1 (PSU replaced),ticket,RX-400,FW 4.2.1,2025-04-02,2025-04-03,TKT-22031,public,resolved,,,,tickets/tickets.csv
+TKT-22047,Resolved ticket: E205 fan alarm below 18 C (upgrade),ticket,RX-400,FW 4.1.3,2025-01-14,2025-01-15,TKT-22047,public,resolved,,,,tickets/tickets.csv
+TKT-22058,Resolved ticket: E205 after upgrade (FAN2 connector),ticket,RX-400,FW 4.2.1,2025-05-20,2025-05-21,TKT-22058,public,resolved,,,,tickets/tickets.csv
+TKT-22071,Resolved ticket: LX-200 E410 after Secure Boot enablement,ticket,LX-200,BIOS 2.1,2025-06-10,2025-06-10,TKT-22071,public,resolved,,,,tickets/tickets.csv
+TKT-22090,Resolved ticket: PS-900 ERR_DRV_0x80070005 driver install,ticket,PS-900,6.1,2025-07-22,2025-07-22,TKT-22090,public,resolved,,,,tickets/tickets.csv
+TKT-22103,Resolved ticket: RX-400 Wi-Fi drops with E310,ticket,RX-400,FW 4.1.3,2024-12-02,2024-12-03,TKT-22103,public,resolved,,,,tickets/tickets.csv
+TKT-22112,Resolved ticket: LX-200 E-0x7F3A signature mismatch,ticket,LX-200,BIOS 2.1,2025-08-03,2025-08-04,TKT-22112,public,resolved,,,,tickets/tickets.csv
+TKT-22120,Resolved ticket: RX-400 firmware rollback to 4.1.3,ticket,RX-400,FW 4.2.1,2025-09-09,2025-09-09,TKT-22120,public,resolved,,,,tickets/tickets.csv

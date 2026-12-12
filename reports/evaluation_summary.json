@@ -1,0 +1,188 @@
+{
+  "generator_mode": "REAL LLM",
+  "generator_is_real": true,
+  "chunks_indexed": 54,
+  "documents_indexed": 21,
+  "questions": 25,
+  "runs": 50,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 5,
+  "min_dense_similarity": 0.3,
+  "temperature": 0.0,
+  "max_tokens": 2000,
+  "elapsed_s": 361.5,
+  "versions": {
+    "V1": {
+      "kpis": {
+        "precision_at_k": 0.4666666666666667,
+        "recall_at_k": 0.8809523809523809,
+        "citation_accuracy": 0.8698224852071006,
+        "groundedness": 0.8698224852071006,
+        "hallucination_rate": 0.1301775147928994,
+        "refusal_correctness": 1.0,
+        "p95_latency_ms": 12793.359999999999,
+        "agent_override_rate": null
+      },
+      "n": {
+        "answerable": 21,
+        "unanswerable": 4,
+        "drafts_with_claims": 20,
+        "claims": 169
+      },
+      "answer_rate_answerable": 0.38095238095238093,
+      "false_answer_rate_unanswerable": 0.0,
+      "withheld_count": 12,
+      "forbidden_fact_violations": 0,
+      "mean_fact_coverage": 0.38095238095238093,
+      "median_total_ms": 7379.4,
+      "sweep_at_k": {
+        "1": {
+          "precision_at_k": 0.7142857142857143,
+          "recall_at_k": 0.6190476190476191
+        },
+        "3": {
+          "precision_at_k": 0.6031714285714286,
+          "recall_at_k": 0.8333333333333334
+        },
+        "5": {
+          "precision_at_k": 0.4666666666666667,
+          "recall_at_k": 0.8809523809523809
+        },
+        "8": {
+          "precision_at_k": 0.4107142857142857,
+          "recall_at_k": 0.9523809523809523
+        }
+      },
+      "kpi_checks": {
+        "precision_at_k": {
+          "target": 0.4,
+          "op": ">=",
+          "meets": true
+        },
+        "recall_at_k": {
+          "target": 0.9,
+          "op": ">=",
+          "meets": false
+        },
+        "citation_accuracy": {
+          "target": 0.95,
+          "op": ">=",
+          "meets": false
+        },
+        "groundedness": {
+          "target": 0.9,
+          "op": ">=",
+          "meets": false
+        },
+        "hallucination_rate": {
+          "target": 0.05,
+          "op": "<=",
+          "meets": false
+        },
+        "refusal_correctness": {
+          "target": 0.9,
+          "op": ">=",
+          "meets": true
+        },
+        "p95_latency_ms": {
+          "target": 8000,
+          "op": "<=",
+          "meets": false
+        },
+        "agent_override_rate": {
+          "target": null,
+          "op": "n/a",
+          "meets": null
+        }
+      }
+    },
+    "V2": {
+      "kpis": {
+        "precision_at_k": 0.4666666666666666,
+        "recall_at_k": 0.9047619047619048,
+        "citation_accuracy": 0.8972972972972973,
+        "groundedness": 0.8972972972972973,
+        "hallucination_rate": 0.10270270270270271,
+        "refusal_correctness": 1.0,
+        "p95_latency_ms": 12688.079999999998,
+        "agent_override_rate": null
+      },
+      "n": {
+        "answerable": 21,
+        "unanswerable": 4,
+        "drafts_with_claims": 20,
+        "claims": 185
+      },
+      "answer_rate_answerable": 0.5714285714285714,
+      "false_answer_rate_unanswerable": 0.0,
+      "withheld_count": 9,
+      "forbidden_fact_violations": 0,
+      "mean_fact_coverage": 0.5238095238095238,
+      "median_total_ms": 7152.3,
+      "sweep_at_k": {
+        "1": {
+          "precision_at_k": 0.8095238095238095,
+          "recall_at_k": 0.7380952380952381
+        },
+        "3": {
+          "precision_at_k": 0.6031857142857143,
+          "recall_at_k": 0.8809523809523809
+        },
+        "5": {
+          "precision_at_k": 0.4666666666666666,
+          "recall_at_k": 0.9047619047619048
+        },
+        "8": {
+          "precision_at_k": 0.4166666666666667,
+          "recall_at_k": 1.0
+        }
+      },
+      "kpi_checks": {
+        "precision_at_k": {
+          "target": 0.4,
+          "op": ">=",
+          "meets": true
+        },
+        "recall_at_k": {
+          "target": 0.9,
+          "op": ">=",
+          "meets": true
+        },
+        "citation_accuracy": {
+          "target": 0.95,
+          "op": ">=",
+          "meets": false
+        },
+        "groundedness": {
+          "target": 0.9,
+          "op": ">=",
+          "meets": false
+        },
+        "hallucination_rate": {
+          "target": 0.05,
+          "op": "<=",
+          "meets": false
+        },
+        "refusal_correctness": {
+          "target": 0.9,
+          "op": ">=",
+          "meets": true
+        },
+        "p95_latency_ms": {
+          "target": 8000,
+          "op": "<=",
+          "meets": false
+        },
+        "agent_override_rate": {
+          "target": null,
+          "op": "n/a",
+          "meets": null
+        }
+      }
+    }
+  },
+  "models_called": [
+    "anthropic/claude-haiku-5.5",
+    "anthropic/claude-sonnet-5.5"
+  ]
+}

@@ -1,0 +1,10 @@
+Revision 1.0 | Published 2025-06-12 | Source SYN-PS900-REL-61 | Synthetic document
+TITLE: Orbit Print Server 6.1 Release Notes
+SECTION 1: Supported Platforms
+Orbit Print Server 6.1 is supported on Windows 10 22H2 and Windows 11 23H2 and later. Linux hosts are not supported in this release.
+PAGE_BREAK
+SECTION 2: New in 6.1
+- Signed driver packages for all supported printer families.
+- Improved installer logging to the Orbit logs folder.
+SECTION 3: Known Issues
+- On hardened endpoints, the driver step can fail with ERR_DRV_0x80070005 when the installer is not run with administrative rights. See KB-1041.

@@ -1,0 +1,100 @@
+{
+  "generator": "REAL LLM",
+  "1_primary_outage": {
+    "status": "withheld",
+    "generation_fallback": true,
+    "model_used": "openai/gpt-6-luna",
+    "trace": [
+      "route [ok] FACTUAL (complexity) -> Model A",
+      "retrieve [ok] V1-dense returned 5 chunks",
+      "evidence_gate [pass] best dense similarity 0.623 >= 0.3",
+      "context [ok] 2 cross-reference chunk(s) added; 6 sources, 2623/4800 chars; 1 superseded chunk(s) excluded; 0 line(s) quarantined",
+      "route [ok] final: Model B (anthropic/claude-sonnet-5.5); high-risk context (conflicting sources or internal document) -> Model B",
+      "generate [failed] primary anthropic/claude-sonnet-5.5 attempt 1: simulated model outage for anthropic/claude-sonnet-5.5 (SIMULATE_LLM_FAILURE=primary)",
+      "generate [failed] primary anthropic/claude-sonnet-5.5 attempt 2: simulated model outage for anthropic/claude-sonnet-5.5 (SIMULATE_LLM_FAILURE=primary)",
+      "fallback [activated] switching to backup model openai/gpt-6-luna",
+      "generate [ok] backup openai/gpt-6-luna attempt 1 (real=True)",
+      "validate [withheld] citation_valid=True, groundedness=0.75"
+    ]
+  },
+  "2_all_models_down": {
+    "status": "extractive",
+    "answer": "Issue Summary: What does error E102 mean on the RX-400?\nRecommended Troubleshooting Steps:\n- E101 Power Supply Input Fault: check the mains supply. [S1]\n- E102 Power Supply Undervoltage: see Section 2. [S1]\n- E103 Power Supply Overtemperature: check the intake airflow. [S1]\n- E205 Fan 2 Stall or Thermal Alarm: see Section 3. [S1]\nSupporting Sources: [S1] [S2]\nEvidence Status: Auto-draft unavailable; showing verbatim source excerpts (no LLM).\nEscalation Recommendation: Review the excerpts and escalate if they do not resolve the issue.",
+    "trace": [
+      "route [ok] FACTUAL (complexity) -> Model A",
+      "retrieve [ok] V1-dense returned 5 chunks",
+      "evidence_gate [pass] best dense similarity 0.623 >= 0.3",
+      "context [ok] 2 cross-reference chunk(s) added; 6 sources, 2623/4800 chars; 1 superseded chunk(s) excluded; 0 line(s) quarantined",
+      "route [ok] final: Model B (anthropic/claude-sonnet-5.5); high-risk context (conflicting sources or internal document) -> Model B",
+      "generate [failed] primary anthropic/claude-sonnet-5.5 attempt 1: simulated model outage for anthropic/claude-sonnet-5.5 (SIMULATE_LLM_FAILURE=all)",
+      "generate [failed] primary anthropic/claude-sonnet-5.5 attempt 2: simulated model outage for anthropic/claude-sonnet-5.5 (SIMULATE_LLM_FAILURE=all)",
+      "fallback [activated] switching to backup model openai/gpt-6-luna",
+      "generate [failed] backup openai/gpt-6-luna attempt 1: simulated model outage for openai/gpt-6-luna (SIMULATE_LLM_FAILURE=all)",
+      "validate [extractive] extractive excerpts used after all model calls failed"
+    ]
+  },
+  "3_bad_deploy_auto_rollback": {
+    "requests": [
+      {
+        "request": 1,
+        "active_before": "V2",
+        "executed": "V1-dense",
+        "fallback": true,
+        "status": "withheld",
+        "auto_rollback_in_trace": false
+      },
+      {
+        "request": 2,
+        "active_before": "V2",
+        "executed": "V1-dense",
+        "fallback": true,
+        "status": "withheld",
+        "auto_rollback_in_trace": false
+      },
+      {
+        "request": 3,
+        "active_before": "V2",
+        "executed": "V1-dense",
+        "fallback": true,
+        "status": "withheld",
+        "auto_rollback_in_trace": false
+      },
+      {
+        "request": 4,
+        "active_before": "V2",
+        "executed": "V1-dense",
+        "fallback": true,
+        "status": "withheld",
+        "auto_rollback_in_trace": false
+      },
+      {
+        "request": 5,
+        "active_before": "V2",
+        "executed": "V1-dense",
+        "fallback": true,
+        "status": "sufficient",
+        "auto_rollback_in_trace": true
+      },
+      {
+        "request": 6,
+        "active_before": "V1",
+        "executed": "V1-dense",
+        "fallback": false,
+        "status": "sufficient",
+        "auto_rollback_in_trace": false
+      }
+    ],
+    "active_after": "V1",
+    "registry_active_after": "V1",
+    "rollback_events": [
+      {
+        "timestamp": "2026-12-12T06:23:40+00:00",
+        "kind": "rollback_auto",
+        "previous_version": "V2",
+        "new_version": "V1",
+        "reason": "auto: verifier pass rate 0.20 < 0.85; fallback rate 1.00 > 0.3; P95 9040 ms > 8000 ms"
+      }
+    ],
+    "health_breaches": []
+  }
+}

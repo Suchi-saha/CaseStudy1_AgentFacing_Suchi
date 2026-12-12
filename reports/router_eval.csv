@@ -1,0 +1,64 @@
+policy,question_id,model_used,route_reason,cascaded,status,delivered,claims_total,claims_grounded,citation_valid,total_ms,cost_usd
+always_a,G01,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,9,9,True,6966.0,0.0009871
+always_a,G02,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,sufficient,True,4,4,True,17498.4,0.015798
+always_a,G03,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,10,9,True,14692.7,0.012514
+always_a,G04,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,6,6,True,5393.6,0.0007373
+always_a,G05,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,4,4,True,6927.8,0.0008818
+always_a,G06,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,12,11,True,21977.2,0.022312
+always_a,G07,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,3,3,True,9793.8,0.0011985
+always_a,G08,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,7,7,True,8675.5,0.0012057
+always_a,G09,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,6,6,True,6183.5,0.0007732
+always_a,G10,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,8,8,True,5658.2,0.0007737
+always_a,G11,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,2,1,True,11085.1,0.011444
+always_a,G12,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,10,10,True,4641.3,0.0006806
+always_a,G13,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,8,8,True,7231.7,0.0008788
+always_a,G14,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,3,2,True,8357.7,0.008574
+always_a,G15,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,11,7,True,11757.7,0.01285
+always_a,G16,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,5,5,True,6641.9,0.0008759
+always_a,G17,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,19,19,True,8767.3,0.0012497
+always_a,G18,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,15,12,True,22417.2,0.023616
+always_a,G19,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,15,14,True,15755.6,0.016304
+always_a,G20,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,sufficient,True,1,1,True,9993.2,0.0011838
+always_a,G21,anthropic/claude-haiku-5.5,baseline policy: always Model A,False,insufficient,False,0,0,False,2877.1,0.0003599
+always_b,G01,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,8,7,True,8003.9,0.016482
+always_b,G02,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,5,3,True,8513.9,0.015418
+always_b,G03,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,10,10,True,6035.9,0.011974
+always_b,G04,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,6,6,True,4272.5,0.009786
+always_b,G05,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,5,5,True,7087.9,0.013076
+always_b,G06,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,11,10,True,10909.1,0.018882
+always_b,G07,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,9,9,True,10050.8,0.01798
+always_b,G08,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,12,10,True,11946.3,0.020974
+always_b,G09,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,6,6,True,4434.1,0.010164
+always_b,G10,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,8,8,True,9764.5,0.017924
+always_b,G11,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,5,1,True,6111.4,0.010574
+always_b,G12,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,10,10,True,4437.5,0.010232
+always_b,G13,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,6,6,True,4392.3,0.009636
+always_b,G14,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,6,3,True,4302.1,0.008754
+always_b,G15,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,6,3,True,7812.2,0.01466
+always_b,G16,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,9,8,True,5631.8,0.012808
+always_b,G17,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,18,16,True,13234.9,0.024534
+always_b,G18,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,12,9,True,10811.5,0.019756
+always_b,G19,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,withheld,False,15,14,True,7161.9,0.016864
+always_b,G20,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,sufficient,True,7,7,True,6043.5,0.012396
+always_b,G21,anthropic/claude-sonnet-5.5,baseline policy: always Model B,False,insufficient,False,0,0,False,2579.8,0.005748
+routed,G01,anthropic/claude-sonnet-5.5,high-risk context (conflicting sources or internal document) -> Model B,False,withheld,False,9,7,True,5350.4,0.012872
+routed,G02,anthropic/claude-sonnet-5.5,troubleshooting/decision keywords ['fix'] -> procedure synthesis needs the more capable model,False,withheld,False,5,4,True,7870.0,0.015078
+routed,G03,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,sufficient,True,10,10,True,12762.2,0.011924
+routed,G04,anthropic/claude-haiku-5.5,single factual lookup with no troubleshooting or comparison keywords -> lower-cost model,False,sufficient,True,5,5,True,6072.2,0.0008863
+routed,G05,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,sufficient,True,7,7,True,10877.7,0.010116
+routed,G06,anthropic/claude-sonnet-5.5,high-risk context (conflicting sources or internal document) -> Model B,False,withheld,False,12,9,True,11452.1,0.020502
+routed,G07,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,sufficient,True,9,9,True,18772.8,0.01754
+routed,G08,anthropic/claude-sonnet-5.5,troubleshooting/decision keywords ['what should'] -> procedure synthesis needs the more capable model,False,withheld,False,9,8,True,9501.3,0.018544
+routed,G09,anthropic/claude-sonnet-5.5,"troubleshooting/decision keywords ['fails', 'fix', 'how do i', 'step'] -> procedure synthesis needs the more capable model",False,sufficient,True,6,6,True,4565.5,0.010304
+routed,G10,anthropic/claude-sonnet-5.5,troubleshooting/decision keywords ['fix'] -> procedure synthesis needs the more capable model,False,withheld,False,10,9,True,7982.7,0.015104
+routed,G11,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,3,0,True,8507.2,0.010054
+routed,G12,anthropic/claude-haiku-5.5,single factual lookup with no troubleshooting or comparison keywords -> lower-cost model,False,sufficient,True,11,11,True,6322.1,0.0008321
+routed,G13,anthropic/claude-sonnet-5.5,troubleshooting/decision keywords ['how do i'] -> procedure synthesis needs the more capable model,False,sufficient,True,7,7,True,4340.7,0.009406
+routed,G14,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,4,2,True,8130.7,0.008344
+routed,G15,anthropic/claude-sonnet-5.5,cascade: Model A draft failed verifier -> Model B,True,withheld,False,6,3,True,12820.8,0.01199
+routed,G16,anthropic/claude-haiku-5.5,single factual lookup with no troubleshooting or comparison keywords -> lower-cost model,False,sufficient,True,5,5,True,6318.2,0.0008934
+routed,G17,anthropic/claude-sonnet-5.5,high-risk context (conflicting sources or internal document) -> Model B,False,withheld,False,17,15,True,13553.4,0.024994
+routed,G18,anthropic/claude-sonnet-5.5,"troubleshooting/decision keywords ['articles', 'fails'] -> procedure synthesis needs the more capable model",False,withheld,False,13,10,True,12650.0,0.021916
+routed,G19,anthropic/claude-sonnet-5.5,"troubleshooting/decision keywords ['fix', 'issue', 'resolved'] -> procedure synthesis needs the more capable model",False,withheld,False,15,14,True,7468.4,0.017324
+routed,G20,anthropic/claude-sonnet-5.5,high-risk context (conflicting sources or internal document) -> Model B,False,withheld,False,10,8,True,5771.8,0.012706
+routed,G21,anthropic/claude-haiku-5.5,single factual lookup with no troubleshooting or comparison keywords -> lower-cost model,False,insufficient,False,0,0,False,2599.6,0.0003524
